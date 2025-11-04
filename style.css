@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(to right, #00b09b, #96c93d); /* Green-grey background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.outer-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+}
+
+.chat-phone {
+  width: 100%;
+  max-width: 420px;   /* max phone width */
+  height: 100%;
+  max-height: 700px;  /* max phone height */
+  background-color: #f5f5f5;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.chat-phone h2 {
+  text-align: center;
+  margin: 15px 0;
+  color: #333;
+  background-color: #e0e0e0;
+  padding: 10px;
+}
+
+#chat-box {
+  flex-grow: 1;
+  padding: 10px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+}
+
+.message {
+  margin: 10px 0;
+  padding: 10px 15px;
+  border-radius: 20px;
+  max-width: 70%;
+  word-wrap: break-word;
+}
+
+.user {
+  background-color: #00b09b;
+  color: white;
+  align-self: flex-end;
+}
+
+.bot {
+  background-color: #d3d3d3;
+  color: black;
+  align-self: flex-start;
+}
+
+.input-area {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ccc;
+  background-color: #f0f0f0;
+}
+
+#user-input {
+  flex-grow: 1;
+  padding: 10px;
+  border-radius: 20px 0 0 20px;
+  border: none;
+  font-size: 16px;
+}
+
+#send-btn {
+  padding: 10px 15px;
+  border: none;
+  background-color: #00b09b;
+  color: white;
+  border-radius: 0 20px 20px 0;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#send-btn:hover {
+  background-color: #96c93d;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 480px) {
+  .chat-phone {
+    border-radius: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+  }
+
+  .message {
+    max-width: 85%;
+  }
+
+  #user-input {
+    font-size: 14px;
+  }
+
+  #send-btn {
+    font-size: 14px;
+  }
+}
